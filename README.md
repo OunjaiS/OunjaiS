@@ -1,7 +1,7 @@
 # Sarawut Ounjai, PhD
 
 **Applied AI Scientist & Computational Biologist**  
-*Data Scientist at Gosoft (CP ALL Group) • PhD, Imperial College London • Postdoctoral Collaborator (Naresuan University & Natural History Museum, London)*
+*PhD, Imperial College London • Postdoctoral Collaborator (Naresuan University & Natural History Museum, London)*
 
 [![Website](https://img.shields.io/badge/Portfolio-ounjais.github.io-0A66C2?style=flat-square&logo=google-chrome&logoColor=white)](https://ounjais.github.io)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=nlnxKH0AAAAJ)
